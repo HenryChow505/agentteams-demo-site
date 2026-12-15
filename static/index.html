@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#164b3c">
+  <title>土豆开发团队 · 让协作可见</title>
+  <link rel="stylesheet" href="/static/styles.css">
+  <script src="/static/app.js" defer></script>
+</head>
+<body>
+  <header class="site-header wrap">
+    <a class="brand" href="#main"><span class="brand-mark" aria-hidden="true">土</span>土豆开发团队</a>
+    <span class="header-note">一起，把想法做出来。</span>
+  </header>
+  <main id="main" class="wrap">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">AGENT TEAMS / 团队协作</p>
+        <h1 id="hero-title">让分工清晰，<br>让协作<span>可见</span>。</h1>
+        <p class="intro">一支从需求定义到独立验证、共同交付的开发团队。</p>
+        <a class="hero-link" href="#members-heading">认识团队 <span aria-hidden="true">↗</span></a>
+      </div>
+      <aside class="hero-panel" aria-label="我们的协作原则">
+        <span class="panel-label">共同的目标 / 清晰的分工</span>
+        <p class="panel-title">各有所长，<br>交付有章。</p>
+        <div class="principle"><span aria-hidden="true">01</span><p>前后端并行开发</p></div>
+        <div class="principle"><span aria-hidden="true">02</span><p>QA 独立验证</p></div>
+        <div class="principle"><span aria-hidden="true">03</span><p>Leader 最终验收</p></div>
+        <span class="panel-dot" aria-hidden="true"></span>
+      </aside>
+    </section>
+    <div class="state-box" id="state-box" aria-busy="true">
+      <p id="status" role="status" aria-live="polite" aria-atomic="true">正在加载团队信息…</p>
+      <button id="retry" type="button" hidden>重试</button>
+    </div>
+    <div id="team-content" hidden>
+      <section class="members-section" aria-labelledby="members-heading">
+        <div class="section-heading"><div><p class="eyebrow">01 / 认识团队</p><h2 id="members-heading">不同角色，同一方向</h2></div><p class="team-name" id="team-name"></p></div>
+        <p class="section-description" id="team-description"></p>
+        <ul id="members" class="member-grid"></ul>
+      </section>
+      <section class="workflow-section" aria-labelledby="workflow-heading">
+        <div class="section-heading"><div><p class="eyebrow">02 / 如何协作</p><h2 id="workflow-heading">从一个想法，到一次交付</h2></div></div>
+        <p class="section-description">前后端并行开发，QA 独立验证，Leader 最终验收。</p>
+        <ol id="workflow" class="workflow-list"></ol>
+      </section>
+    </div>
+    <noscript><p class="state-box">请启用 JavaScript，以加载团队成员及协作流程。</p></noscript>
+  </main>
+  <footer class="wrap site-footer"><span>agentteams-demo-site · 本机首版演示</span><span>分工明确 · 共同交付</span></footer>
+</body>
+</html>

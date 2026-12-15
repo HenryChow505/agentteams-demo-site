@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.scratch/
+.venv/
+.env
+.env.*
+.coverage*
+*.zip

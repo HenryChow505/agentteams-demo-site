@@ -1,0 +1,56 @@
+UTC 2026-12-15T10:33:10Z
+Python 3.11.2
+v22.22.3
+PASS 页面与 HTML 引用的 CSS、JS 均由解压服务返回 200；中文及 viewport 声明存在。
+PASS 执行 HTTP 返回的实际 app.js：五名成员、角色、职责及五步流程与真实 API 完全一致。
+PASS http-error 模拟失败后中文错误可见；重试真实接口成功、焦点恢复、无重复卡片。
+PASS network-error 模拟失败后中文错误可见；重试真实接口成功、焦点恢复、无重复卡片。
+PASS 实际服务四种写方法均为 405，数据不变，源码请求为 404。
+真实脚本请求计数=5；执行环境=v22.22.3；未使用浏览器，未验证布局、真实焦点或读屏。
+test_cli_and_binding (test_server.ServerTests.test_cli_and_binding) ... ok
+test_contract (test_server.ServerTests.test_contract) ... 127.0.0.1 - - [15/Dec/2026 10:33:10] "GET /api/team HTTP/1.1" 200 -
+ok
+test_head_and_query (test_server.ServerTests.test_head_and_query) ... 127.0.0.1 - - [15/Dec/2026 10:33:10] "GET /api/team HTTP/1.1" 200 -
+127.0.0.1 - - [15/Dec/2026 10:33:10] "HEAD /api/team HTTP/1.1" 200 -
+127.0.0.1 - - [15/Dec/2026 10:33:10] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [15/Dec/2026 10:33:10] "HEAD / HTTP/1.1" 200 -
+127.0.0.1 - - [15/Dec/2026 10:33:10] "GET /static/styles.css HTTP/1.1" 200 -
+127.0.0.1 - - [15/Dec/2026 10:33:10] "HEAD /static/styles.css HTTP/1.1" 200 -
+127.0.0.1 - - [15/Dec/2026 10:33:10] "GET /static/app.js HTTP/1.1" 200 -
+127.0.0.1 - - [15/Dec/2026 10:33:10] "HEAD /static/app.js HTTP/1.1" 200 -
+127.0.0.1 - - [15/Dec/2026 10:33:10] "GET /missing HTTP/1.1" 404 -
+127.0.0.1 - - [15/Dec/2026 10:33:10] "HEAD /missing HTTP/1.1" 404 -
+127.0.0.1 - - [15/Dec/2026 10:33:10] "GET /api/team?refresh=1 HTTP/1.1" 200 -
+ok
+test_internal_error (test_server.ServerTests.test_internal_error) ... 127.0.0.1 - - [15/Dec/2026 10:33:10] "GET /api/team HTTP/1.1" 500 -
+ok
+test_read_only (test_server.ServerTests.test_read_only) ... 127.0.0.1 - - [15/Dec/2026 10:33:10] "GET /api/team HTTP/1.1" 200 -
+127.0.0.1 - - [15/Dec/2026 10:33:10] "POST /api/team HTTP/1.1" 405 -
+127.0.0.1 - - [15/Dec/2026 10:33:10] "PUT /api/team HTTP/1.1" 405 -
+127.0.0.1 - - [15/Dec/2026 10:33:10] "PATCH /api/team HTTP/1.1" 405 -
+127.0.0.1 - - [15/Dec/2026 10:33:10] "DELETE /api/team HTTP/1.1" 405 -
+127.0.0.1 - - [15/Dec/2026 10:33:10] "GET /api/team HTTP/1.1" 200 -
+ok
+test_static_and_missing (test_server.ServerTests.test_static_and_missing) ... 127.0.0.1 - - [15/Dec/2026 10:33:10] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [15/Dec/2026 10:33:10] "GET /static/styles.css HTTP/1.1" 200 -
+127.0.0.1 - - [15/Dec/2026 10:33:10] "GET /static/app.js HTTP/1.1" 200 -
+127.0.0.1 - - [15/Dec/2026 10:33:10] "GET /missing HTTP/1.1" 404 -
+127.0.0.1 - - [15/Dec/2026 10:33:10] "GET /static/ HTTP/1.1" 404 -
+127.0.0.1 - - [15/Dec/2026 10:33:10] "GET /api/unknown HTTP/1.1" 404 -
+127.0.0.1 - - [15/Dec/2026 10:33:10] "GET /server.py HTTP/1.1" 404 -
+127.0.0.1 - - [15/Dec/2026 10:33:10] "GET / HTTP/1.1" 404 -
+ok
+test_traversal (test_server.ServerTests.test_traversal) ... 127.0.0.1 - - [15/Dec/2026 10:33:10] "GET /../private.txt HTTP/1.1" 404 -
+127.0.0.1 - - [15/Dec/2026 10:33:10] "GET /static/../private.txt HTTP/1.1" 404 -
+127.0.0.1 - - [15/Dec/2026 10:33:10] "GET /static/%2e%2e/private.txt HTTP/1.1" 404 -
+127.0.0.1 - - [15/Dec/2026 10:33:10] "GET /static/%252e%252e/private.txt HTTP/1.1" 404 -
+127.0.0.1 - - [15/Dec/2026 10:33:10] "GET /static/..%2fprivate.txt HTTP/1.1" 404 -
+127.0.0.1 - - [15/Dec/2026 10:33:10] "GET /static/..%5cprivate.txt HTTP/1.1" 404 -
+127.0.0.1 - - [15/Dec/2026 10:33:10] "GET /static/%00index.html HTTP/1.1" 404 -
+127.0.0.1 - - [15/Dec/2026 10:33:10] "GET /static/app.js HTTP/1.1" 404 -
+ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.807s
+
+OK

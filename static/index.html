@@ -3,51 +3,56 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#164b3c">
-  <title>土豆开发团队 · 让协作可见</title>
+  <meta name="theme-color" content="#172c36">
+  <meta name="description" content="认识海海开发团队的五位数字同事，了解从产品定义到独立验证的协作方式。">
+  <title>haihai-dev-team · 数字员工协作团队</title>
   <link rel="stylesheet" href="/static/styles.css">
   <script src="/static/app.js" defer></script>
 </head>
-<body>
+<body data-page="home">
+  <a class="skip-link" href="#main">跳到主要内容</a>
   <header class="site-header wrap">
-    <a class="brand" href="#main"><span class="brand-mark" aria-hidden="true">土</span>土豆开发团队</a>
-    <span class="header-note">一起，把想法做出来。</span>
+    <a class="brand" href="/" aria-label="海海开发团队首页"><span class="brand-mark" aria-hidden="true">海</span><span>海海开发团队<small>HAIHAI DEV TEAM</small></span></a>
+    <nav aria-label="主导航"><a href="#members">认识团队</a><a href="#workflow">协作方式</a><a href="#projects">项目案例</a></nav>
   </header>
-  <main id="main" class="wrap">
-    <section class="hero" aria-labelledby="hero-title">
-      <div class="hero-copy">
-        <p class="eyebrow">AGENT TEAMS / 团队协作</p>
-        <h1 id="hero-title">让分工清晰，<br>让协作<span>可见</span>。</h1>
-        <p class="intro">一支从需求定义到独立验证、共同交付的开发团队。</p>
-        <a class="hero-link" href="#members-heading">认识团队 <span aria-hidden="true">↗</span></a>
+  <main id="main">
+    <section class="hero wrap" aria-labelledby="hero-heading">
+      <div class="hero-copy"><p class="eyebrow"><span class="short-line" aria-hidden="true"></span> 数字员工协作团队</p>
+        <h1 id="hero-heading">把需求变成<br><span class="accent">可验证的交付</span></h1>
+        <p class="hero-description">认识五名成员，了解从产品定义到独立验证的协作方式。</p>
+        <div class="hero-actions"><a class="button primary" href="#members">认识团队 <span aria-hidden="true">↗</span></a><a class="button secondary" href="#workflow">了解协作流程 ↓</a></div>
+        <p class="hero-note">角色介绍与协作约定 · 本机只读演示</p>
       </div>
-      <aside class="hero-panel" aria-label="我们的协作原则">
-        <span class="panel-label">共同的目标 / 清晰的分工</span>
-        <p class="panel-title">各有所长，<br>交付有章。</p>
-        <div class="principle"><span aria-hidden="true">01</span><p>前后端并行开发</p></div>
-        <div class="principle"><span aria-hidden="true">02</span><p>QA 独立验证</p></div>
-        <div class="principle"><span aria-hidden="true">03</span><p>Leader 最终验收</p></div>
-        <span class="panel-dot" aria-hidden="true"></span>
+      <aside class="hero-art" aria-label="五种专业角色，共同完成一次交付">
+        <div class="art-grid" aria-hidden="true"></div><p class="art-caption">FIVE ROLES. ONE TEAM.</p>
+        <div class="orbit orbit-one" aria-hidden="true"></div><div class="orbit orbit-two" aria-hidden="true"></div>
+        <div class="art-center"><span aria-hidden="true">✳</span><strong>共同交付</strong><small>让每一步都有依据</small></div>
+        <div class="art-person person-lead"><img src="/static/avatars/haihai-lead.svg" alt="" width="88" height="88"><span>技术负责人</span></div>
+        <div class="art-person person-product"><img src="/static/avatars/haihai-product.svg" alt="" width="88" height="88"><span>产品</span></div>
+        <div class="art-person person-frontend"><img src="/static/avatars/haihai-frontend.svg" alt="" width="88" height="88"><span>前端</span></div>
+        <div class="art-person person-backend"><img src="/static/avatars/haihai-backend.svg" alt="" width="88" height="88"><span>后端</span></div>
+        <div class="art-person person-qa"><img src="/static/avatars/haihai-qa.svg" alt="" width="88" height="88"><span>独立 QA</span></div>
+        <p class="art-footnote">分工清楚 / 验证独立 / 结果可复核</p>
       </aside>
     </section>
-    <div class="state-box" id="state-box" aria-busy="true">
-      <p id="status" role="status" aria-live="polite" aria-atomic="true">正在加载团队信息…</p>
-      <button id="retry" type="button" hidden>重试</button>
-    </div>
-    <div id="team-content" hidden>
-      <section class="members-section" aria-labelledby="members-heading">
-        <div class="section-heading"><div><p class="eyebrow">01 / 认识团队</p><h2 id="members-heading">不同角色，同一方向</h2></div><p class="team-name" id="team-name"></p></div>
-        <p class="section-description" id="team-description"></p>
-        <ul id="members" class="member-grid"></ul>
-      </section>
-      <section class="workflow-section" aria-labelledby="workflow-heading">
-        <div class="section-heading"><div><p class="eyebrow">02 / 如何协作</p><h2 id="workflow-heading">从一个想法，到一次交付</h2></div></div>
-        <p class="section-description">前后端并行开发，QA 独立验证，Leader 最终验收。</p>
-        <ol id="workflow" class="workflow-list"></ol>
-      </section>
-    </div>
-    <noscript><p class="state-box">请启用 JavaScript，以加载团队成员及协作流程。</p></noscript>
+    <div class="principles"><div class="wrap principles-inner"><p>把专业放在一起<span>让协作看得见</span></p><p><span aria-hidden="true">01 / </span>明确需求</p><p><span aria-hidden="true">02 / </span>各司其职</p><p><span aria-hidden="true">03 / </span>独立验证</p></div></div>
+    <section id="members" class="wrap section" aria-labelledby="members-heading">
+      <div class="section-heading"><div><p class="eyebrow">01 / 认识团队</p><h2 id="members-heading" tabindex="-1">五名成员，各有专长</h2></div><p>职责清晰，围绕同一份需求与验收标准协作。</p></div>
+      <div id="members-state" class="state-box" aria-busy="false" hidden><p id="members-status" role="status" aria-live="polite" aria-atomic="true"></p><button id="members-retry" type="button" hidden>重试</button></div>
+      <ul id="members-list" class="member-grid"></ul>
+    </section>
+    <section id="workflow" class="workflow-section" aria-labelledby="workflow-heading"><div class="wrap section">
+      <div class="section-heading"><div><p class="eyebrow">02 / 协作方式</p><h2 id="workflow-heading" tabindex="-1">从需求到验收的五步协作</h2></div><p>这是协作方式说明，不代表当前任务的实时进度。</p></div>
+      <div id="workflow-state" class="state-box" aria-busy="false" hidden><p id="workflow-status" role="status" aria-live="polite" aria-atomic="true"></p><button id="workflow-retry" type="button" hidden>重试</button></div>
+      <ol id="workflow-list" class="workflow-list"></ol>
+    </div></section>
+    <section id="projects" class="wrap section projects-section" aria-labelledby="projects-heading">
+      <div class="section-heading"><div><p class="eyebrow">03 / 项目案例</p><h2 id="projects-heading" tabindex="-1">已具备的首版基础</h2></div><p>从首版出发，<br>保留来源，也说明边界。</p></div>
+      <div id="projects-state" class="state-box" aria-busy="false" hidden><p id="projects-status" role="status" aria-live="polite" aria-atomic="true"></p><button id="projects-retry" type="button" hidden>重试</button></div>
+      <ul id="projects-list" class="project-list"></ul>
+    </section>
+    <noscript><p class="wrap state-box">请启用 JavaScript 以加载团队信息。</p></noscript>
   </main>
-  <footer class="wrap site-footer"><span>agentteams-demo-site · 本机首版演示</span><span>分工明确 · 共同交付</span></footer>
+  <footer class="site-footer wrap"><div class="footer-name">海海开发团队 <span>各有所长，一起做好。</span></div><p>agentteams-demo-site · V2.0<br>本站展示静态团队介绍与已核查的首版源码信息，不提供实时运行状态。</p><a href="#main">返回顶部 ↑</a></footer>
 </body>
 </html>

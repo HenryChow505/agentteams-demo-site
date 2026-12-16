@@ -61,8 +61,8 @@ class ServerTests(unittest.TestCase):
         self.assertEqual(headers["Cache-Control"], "no-store")
         self.assertEqual(int(headers["Content-Length"]), len(body))
         team = json.loads(body)
-        self.assertEqual(team["name"], "tudou-dev-team")
-        expected = ["tudou-lead", "tudou-product", "tudou-frontend", "tudou-backend", "tudou-qa"]
+        self.assertEqual(team["name"], "haihai-dev-team")
+        expected = ["haihai-lead", "haihai-product", "haihai-frontend", "haihai-backend", "haihai-qa"]
         self.assertEqual([member["id"] for member in team["members"]], expected)
         self.assertEqual([member["name"] for member in team["members"]], expected)
         self.assertEqual([member["role"] for member in team["members"]], ["技术负责人", "产品", "前端", "后端", "独立质量验证"])

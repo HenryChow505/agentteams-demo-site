@@ -1,0 +1,63 @@
+{
+  "name": "haihai-dev-team",
+  "description": "一支从需求定义到独立验证、共同交付的开发团队。",
+  "members": [
+    {
+      "id": "haihai-lead",
+      "name": "haihai-lead",
+      "role": "技术负责人",
+      "responsibility": "统筹分工、集成决策与最终验收。"
+    },
+    {
+      "id": "haihai-product",
+      "name": "haihai-product",
+      "role": "产品",
+      "responsibility": "定义需求、信息结构、页面文案与验收标准。"
+    },
+    {
+      "id": "haihai-frontend",
+      "name": "haihai-frontend",
+      "role": "前端",
+      "responsibility": "实现中文页面、响应式布局与接口交互。"
+    },
+    {
+      "id": "haihai-backend",
+      "name": "haihai-backend",
+      "role": "后端",
+      "responsibility": "提供本机服务、只读接口与静态资源服务。"
+    },
+    {
+      "id": "haihai-qa",
+      "name": "haihai-qa",
+      "role": "独立质量验证",
+      "responsibility": "独立检查功能、适配与失败场景，记录实际结果。"
+    }
+  ],
+  "workflow": [
+    {
+      "id": "define",
+      "title": "产品定义",
+      "description": "明确首版内容、接口契约与可验证的验收标准。"
+    },
+    {
+      "id": "develop",
+      "title": "前后端开发",
+      "description": "前端与后端依据同一契约并行实现。"
+    },
+    {
+      "id": "integrate",
+      "title": "集成",
+      "description": "合并页面与服务，核对接口并完成本机联调。"
+    },
+    {
+      "id": "qa",
+      "title": "独立 QA",
+      "description": "独立验证正常、错误与移动端场景。"
+    },
+    {
+      "id": "accept",
+      "title": "Leader 验收",
+      "description": "技术负责人依据交付物与真实测试记录做最终验收。"
+    }
+  ]
+}

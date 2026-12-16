@@ -1,0 +1,19 @@
+{
+  "sourceArchive": "/tmp/v1-b501fc4-185.zip",
+  "archiveSha256": "7991faefe355fb2cea69eaf6244c1af752938f60e6d65bf8b679710c88cb46a6",
+  "assertedCommit": "b501fc4",
+  "files": {
+    ".gitignore": "0e5454f58c80f463f2f6edee74e1d1ddec5d819ee8f4240455214f96812a6da7",
+    "INTEGRATION_TEST_OUTPUT.txt": "c2cb5341945cd165f5987d7df63c5955015f39864505b569ba8853fc4a39474f",
+    "README.md": "3701b33502e9b51cc93b1d2a7a9ccb05585eece9c8827004db6765f2b807fa5b",
+    "TEST_RESULTS.md": "53803b6e0298912c0bff976e2aa54a53f47e1417d17814df00462da1e9379ad5",
+    "server.py": "ff4575d397122bca5daf1adfcf785113ae7045f789d3ab809b27b9c342a53c89",
+    "static/app.js": "fde7466c7a3789d8ef25d2b98f7549909d4527eb2019ee4dd56ef9ae6187c5e5",
+    "static/index.html": "53b97395c5f4f16a625620d2467209c67cf26bd7fc160c64abce4962d38643f3",
+    "static/styles.css": "fa084551c8c3931b1ee43744aa566450177e39d2ebce3ac5c08533eb6031f2d8",
+    "tests/test_server.py": "960dd4fb967a01b2d17ddf8bc53de0a15e9a1ce32a095b5e8b81f5f817047ecf"
+  },
+  "baselineTestCount": 8,
+  "baselineTestOutcome": "8 passed, 0 skipped; exit 0; 1.210s; 2026-12-16 UTC",
+  "baselineTestCommand": "python3 -B -m unittest discover -s tests -v"
+}

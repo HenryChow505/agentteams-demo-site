@@ -1,0 +1,12 @@
+{
+  "version": "2.0.0",
+  "requestLabel": "202612151747-1.8.9",
+  "baselineGit": "b501fc4",
+  "baselineArchiveSha256": "7991faefe355fb2cea69eaf6244c1af752938f60e6d65bf8b679710c88cb46a6",
+  "originalTestsSha256": "960dd4fb967a01b2d17ddf8bc53de0a15e9a1ce32a095b5e8b81f5f817047ecf",
+  "stage": "release",
+  "revisionBaseArchive": "demo-187-r2-rc2.zip",
+  "revisionBaseArchiveSha256": "21bb5862c7dcc7bc1f7bd81ae20164304c73c8b50a4996299f96c9a73bcfdc53",
+  "integratedTestCount": 52,
+  "contractVersion": 2
+}

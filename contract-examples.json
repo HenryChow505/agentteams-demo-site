@@ -1,0 +1,326 @@
+{
+  "contractVersion": 2,
+  "GET /api/members": {
+    "members": [
+      {
+        "id": "haihai-lead",
+        "name": "haihai-lead",
+        "role": "技术负责人",
+        "responsibility": "统筹分工、集成决策与最终验收。",
+        "personality": "重证据复验",
+        "capabilities": [
+          "技术方案与任务分工",
+          "接口与集成决策",
+          "基于证据的交付验收"
+        ],
+        "collaborations": [
+          {
+            "memberId": "haihai-product",
+            "description": "确认需求边界与可验证的验收条件。"
+          },
+          {
+            "memberId": "haihai-frontend",
+            "description": "协调页面与服务集成。"
+          },
+          {
+            "memberId": "haihai-backend",
+            "description": "协调接口兼容与运行方案。"
+          },
+          {
+            "memberId": "haihai-qa",
+            "description": "依据独立验证记录复核交付结果。"
+          }
+        ],
+        "avatar": "/static/avatars/haihai-lead.svg",
+        "avatarAlt": "技术负责人的原创角色头像",
+        "detailUrl": "/members/haihai-lead"
+      },
+      {
+        "id": "haihai-product",
+        "name": "haihai-product",
+        "role": "产品",
+        "responsibility": "定义需求、信息结构、页面文案与验收标准。",
+        "personality": "重可观察验收",
+        "capabilities": [
+          "需求边界与信息架构",
+          "中文页面文案",
+          "可观察的验收标准"
+        ],
+        "collaborations": [
+          {
+            "memberId": "haihai-lead",
+            "description": "交付明确的需求边界与验收约定。"
+          },
+          {
+            "memberId": "haihai-frontend",
+            "description": "约定页面层级、文案和交互状态。"
+          },
+          {
+            "memberId": "haihai-backend",
+            "description": "约定字段、缺省语义和接口样例。"
+          },
+          {
+            "memberId": "haihai-qa",
+            "description": "说明每条验收条件的预期结果。"
+          }
+        ],
+        "avatar": "/static/avatars/haihai-product.svg",
+        "avatarAlt": "产品的原创角色头像",
+        "detailUrl": "/members/haihai-product"
+      },
+      {
+        "id": "haihai-frontend",
+        "name": "haihai-frontend",
+        "role": "前端",
+        "responsibility": "实现中文页面、响应式布局与接口交互。",
+        "personality": "重无障碍",
+        "capabilities": [
+          "原生页面与响应式布局",
+          "键盘可访问性与焦点管理",
+          "接口加载及异常状态呈现"
+        ],
+        "collaborations": [
+          {
+            "memberId": "haihai-product",
+            "description": "将文案和交互约定落到页面。"
+          },
+          {
+            "memberId": "haihai-backend",
+            "description": "按共同契约读取接口。"
+          },
+          {
+            "memberId": "haihai-qa",
+            "description": "配合复现页面与交互问题。"
+          }
+        ],
+        "avatar": "/static/avatars/haihai-frontend.svg",
+        "avatarAlt": "前端的原创角色头像",
+        "detailUrl": "/members/haihai-frontend"
+      },
+      {
+        "id": "haihai-backend",
+        "name": "haihai-backend",
+        "role": "后端",
+        "responsibility": "提供本机服务、只读接口与静态资源服务。",
+        "personality": "重接口兼容",
+        "capabilities": [
+          "Python 标准库本机服务",
+          "只读 JSON 接口与兼容性",
+          "静态资源边界与 HTTP 测试"
+        ],
+        "collaborations": [
+          {
+            "memberId": "haihai-product",
+            "description": "确认内容字段及错误语义。"
+          },
+          {
+            "memberId": "haihai-frontend",
+            "description": "提供一致的列表和详情数据。"
+          },
+          {
+            "memberId": "haihai-qa",
+            "description": "提供可独立复跑的接口测试。"
+          }
+        ],
+        "avatar": "/static/avatars/haihai-backend.svg",
+        "avatarAlt": "后端的原创角色头像",
+        "detailUrl": "/members/haihai-backend"
+      },
+      {
+        "id": "haihai-qa",
+        "name": "haihai-qa",
+        "role": "独立质量验证",
+        "responsibility": "独立检查功能、适配与失败场景，记录实际结果。",
+        "personality": "重独立复现",
+        "capabilities": [
+          "独立解压候选交付物",
+          "功能与异常场景复现",
+          "测试证据与未测项记录"
+        ],
+        "collaborations": [
+          {
+            "memberId": "haihai-product",
+            "description": "依据编号验收条件验证预期。"
+          },
+          {
+            "memberId": "haihai-frontend",
+            "description": "提交可复现的页面问题。"
+          },
+          {
+            "memberId": "haihai-backend",
+            "description": "提交可复现的接口问题。"
+          },
+          {
+            "memberId": "haihai-lead",
+            "description": "交付实际结果和风险记录供复核。"
+          }
+        ],
+        "avatar": "/static/avatars/haihai-qa.svg",
+        "avatarAlt": "独立质量验证的原创角色头像",
+        "detailUrl": "/members/haihai-qa"
+      }
+    ]
+  },
+  "GET /api/members/{id}": {
+    "member": {
+      "id": "haihai-product",
+      "name": "haihai-product",
+      "role": "产品",
+      "responsibility": "定义需求、信息结构、页面文案与验收标准。",
+      "personality": "重可观察验收",
+      "capabilities": [
+        "需求边界与信息架构",
+        "中文页面文案",
+        "可观察的验收标准"
+      ],
+      "collaborations": [
+        {
+          "memberId": "haihai-lead",
+          "description": "交付明确的需求边界与验收约定。"
+        },
+        {
+          "memberId": "haihai-frontend",
+          "description": "约定页面层级、文案和交互状态。"
+        },
+        {
+          "memberId": "haihai-backend",
+          "description": "约定字段、缺省语义和接口样例。"
+        },
+        {
+          "memberId": "haihai-qa",
+          "description": "说明每条验收条件的预期结果。"
+        }
+      ],
+      "avatar": "/static/avatars/haihai-product.svg",
+      "avatarAlt": "产品的原创角色头像",
+      "detailUrl": "/members/haihai-product"
+    }
+  },
+  "GET /api/workflow": {
+    "workflow": [
+      {
+        "id": "define",
+        "title": "产品定义",
+        "description": "明确首版内容、接口契约与可验证的验收标准。",
+        "order": 1,
+        "participants": [
+          "haihai-product"
+        ]
+      },
+      {
+        "id": "develop",
+        "title": "前后端开发",
+        "description": "前端与后端依据同一契约并行实现。",
+        "order": 2,
+        "participants": [
+          "haihai-frontend",
+          "haihai-backend"
+        ]
+      },
+      {
+        "id": "integrate",
+        "title": "集成",
+        "description": "合并页面与服务，核对接口并完成本机联调。",
+        "order": 3,
+        "participants": [
+          "haihai-lead",
+          "haihai-frontend",
+          "haihai-backend"
+        ]
+      },
+      {
+        "id": "qa",
+        "title": "独立 QA",
+        "description": "独立验证正常、错误与移动端场景。",
+        "order": 4,
+        "participants": [
+          "haihai-qa"
+        ]
+      },
+      {
+        "id": "accept",
+        "title": "Leader 验收",
+        "description": "技术负责人依据交付物与真实测试记录做最终验收。",
+        "order": 5,
+        "participants": [
+          "haihai-lead"
+        ]
+      }
+    ]
+  },
+  "GET /api/projects": {
+    "projects": [
+      {
+        "id": "agentteams-demo-site-v1",
+        "title": "agentteams-demo-site 首版团队介绍站",
+        "summary": "首版已提供中文团队介绍页，以原生页面和 Python 标准库本机服务展示五名成员及五步协作。V2.0 在这一源码基础上继续迭代。",
+        "baselineCommit": "b501fc4",
+        "baselineArchiveSha256": "7991faefe355fb2cea69eaf6244c1af752938f60e6d65bf8b679710c88cb46a6",
+        "features": [
+          "中文团队介绍与五名成员职责",
+          "五步协作流程",
+          "GET /api/team 只读接口",
+          "本机静态服务及八项后端测试"
+        ],
+        "evidence": [
+          "请求者提供的首版 ZIP 与指定 SHA256 一致。",
+          "首版 server.py、static/ 页面脚本及 tests/test_server.py 可直接核查。",
+          "产品节点在本次基线核对中实际运行原八项后端测试，全部通过。"
+        ],
+        "limitations": [
+          "首版源码不包含 V2.0 的成员独立详情页与新增四种接口。",
+          "此案例仅描述已核查源码与本次基线 HTTP 测试，不表示生产部署或浏览器验收完成。"
+        ]
+      }
+    ]
+  },
+  "emptyExamples": {
+    "GET /api/members": {
+      "members": []
+    },
+    "GET /api/workflow": {
+      "workflow": []
+    },
+    "GET /api/projects": {
+      "projects": []
+    }
+  },
+  "errorExamples": {
+    "400": {
+      "error": {
+        "code": "invalid_member_id",
+        "message": "成员标识无效。"
+      }
+    },
+    "404_member": {
+      "error": {
+        "code": "member_not_found",
+        "message": "未找到这位成员。"
+      }
+    },
+    "404_route": {
+      "error": {
+        "code": "not_found",
+        "message": "未找到请求的资源。"
+      }
+    },
+    "405": {
+      "error": {
+        "code": "method_not_allowed",
+        "message": "该接口仅支持读取。"
+      }
+    },
+    "500": {
+      "error": {
+        "code": "internal_error",
+        "message": "信息暂时不可用。"
+      }
+    },
+    "500_legacy": {
+      "error": {
+        "code": "internal_error",
+        "message": "团队信息暂时不可用。"
+      }
+    }
+  }
+}
